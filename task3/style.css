@@ -1,0 +1,25 @@
+body{
+  background-color: blanchedalmond;
+}
+div{
+  margin-left: 425px;
+}
+
+#trafficLight {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: black;
+}
+#TrafficLight {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: black;
+}
+#circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: black;
+}

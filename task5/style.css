@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(177, 163, 147);
+    font-size: 2rem;
+}
+button{
+   font-size:medium;
+color: #000000;
+}
+input{
+    font-size: 1.5rem;
+    color: rgb(0, 0, 0);
+}

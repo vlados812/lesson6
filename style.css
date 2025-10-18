@@ -1,0 +1,9 @@
+body{
+    background-color: rgb(216, 200, 180);
+
+}
+button{
+    margin-top: 13.5px;
+    font-size: 1.5rem;
+    border-color: rgb(0, 0, 0) rgb(0, 0, 0) rgb(0, 0, 0);
+}
